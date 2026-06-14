@@ -1,0 +1,33 @@
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++ Build artifacts (from pybind11 and CMake)
+vector_db_cpp/build/
+vector_db_cpp/*.egg-info/
+vector_db_cpp/*.so
+vector_db_cpp/*.dylib
+vector_db_cpp/*.pyd
+*.egg-info/
+
+# Data and models
+data/
+*.pdf
+*.txt
+# (Optional) Ignore the huggingface cache if it happens to be stored locally
+.cache/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
